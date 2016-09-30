@@ -49,7 +49,8 @@
     {
         // cpu时间，毫秒
         "cpu_time": 1,
-        // 见judger文档
+        // -1:WrongAnswer 0:Accepted 1:CPUTimeLimitExceeded 2:RealTimeLimitExceeded
+        // 3:MemoryLimitExceeded 4:RuntimeError 5:SystemError
         "result": 0,
         // 内存，字节
         "memory": 12836864,

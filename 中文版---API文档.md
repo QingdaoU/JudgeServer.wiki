@@ -99,10 +99,7 @@
   ## 响应
   
 ```js
-{
-	"err": None, 
-	"data": "success"
-}
+"success"
 ```
 
 在编译错误的时候，返回
